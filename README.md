@@ -1,47 +1,162 @@
-# Note:
-I have returned to simply listing the ZIP files here.  I know many of you wanted the more normal Release that so many coding people are used to here on GitHub but SO MANY of my users of Wireshark are not coders and struggle with this.  I am trying to make this easy and please everyone.  I have left the Release there if you want the "all in one" download.  That said, it will not be updated with the latest versions of the profiles going forward.
-
 # Wireshark Profiles Repository
-Welcome to all my Fellow Packet Analysts/Sniffers, Network Troubleshooters, and Wireshark geeks!
 
-We have been asked countless times over the years to share, and provide a sharing place for, Wireshark Profiles.  
+### Different Sharks. Different Profiles. Different Perspectives.
 
-As most of you who are Wireshark users know, this is perhaps the most important capability of Wireshark that speeds troubleshooting and elimination of false positives.  Check out this video on the power of Wireshark Profiles:
-https://youtu.be/tSzgcEB9f54
+> [!IMPORTANT]
+> **January 2027 — We've Moved!**
+>
+> All new Wireshark profiles, updates, enhancements, Analysis Suites,
+> Field Guides and companion packet captures are now available from
+> the CellStream Wireshark Profiles Repository.
+>
+> **[Visit the Wireshark Profiles Repository](https://www.cellstream.com/wireshark-profiles-repository/)**
+>
+> **Our Wireshark profiles continue to be FREE!**
 
-You can also get these profiles from our repository on our web site: https://www.cellstream.com/wireshark-profiles-repository/
-And/or you can join our Wireshark Profiles channel on Discord: https://discord.gg/3D6xks7eqD
+---
 
-Yet there are almost no repositories for Wireshark profiles.  
+## A Personal Note from Andy
 
-What???? :frowning:
+Greetings to all my fellow Packet Analysts, Network Scientists,
+Network Troubleshooters and Wireshark geeks!
 
-In fact, I just attended a Wireshark related Webinar where one of the presenters said (and I quote exactly) they "do not like sharing profiles", because, they said "you don't know what things have been set in the profiles that you yourself have not created"!
+When I originally started sharing my Wireshark configuration profiles,
+I had absolutely no idea how popular they would become.
 
-What???? :astonished:
+What started as a way to share some of the tools and techniques I use
+in my own packet analysis, consulting and training has grown into a
+resource that has now exceeded **ONE MILLION downloads!**
 
-I mean, I get the point, someone could sneak something into the profile that is bad.  So you should be wary of this.  
-You should unzip a zipped profile and make sure it only contains TXT files.  
-That said, this is no reason to not share profiles.  It's like saying you should not use open source software because you never know who inserted something into the code.  
-Possible, but in the long run, as long as you are wary, this thinking is ridiculous.  
+That is simply amazing.
 
-We try to state below what changes we have made, additions to, etc. the profiles we offer.  WE DO NOT POST ANYTHING WE WOULD CONSIDER SHADY.
+I want to personally thank everyone who has downloaded, used, shared,
+starred, forked, contributed to and provided feedback on these profiles
+over the years.
 
-## How To Use Our Repository Profiles
-It is now super easy to add our profiles to your Wireshark system.
+You have helped make this project what it is today.
 
-1. Simply download the profile you want (they are all zipped). 
-2. Then from your Wireshark GUI, right click on the lower right corner of the Wireshark GUI - in the Profile box.
-3. Then simply select: Import> from zip file, and pick the file from your downloads directory.  Now you can select the newly imported profile!!
+## Why the Change?
 
-We have always shared our profiles, but we have never opened up a place for others to share back!  So after much consideration, we have decided to give this a try!  
+With the introduction of Wireshark 5.0, I decided it was time to take
+a fresh look at the entire collection of profiles.
 
-## Contribute to Our Profile Repository
-We have always had the position that it would be unsafe to simply open this up to anyone who wishes to upload anything.  So if you wish to contribute a profile, or you modify/improve one of these profiles, please zip up the profile and email me (andyw@cellstream.com)!  I will post sent profiles here.
+This turned into a considerably larger undertaking than I had
+originally anticipated!
 
-Also, feel free to browse our other Wireshark related articles and information here: https://www.cellstream.com/tag/wireshark/
+In addition to revisiting the individual profiles, I began developing
+entire suites of related configuration profiles, along with supporting
+documentation, packet captures and practical exercises.
 
-Did I just save you time and $$$?  I certainly hope so.
-Return the favor - buy me a coffee: https://www.buymeacoffee.com/awalding  or become a patron: https://www.patreon.com/bePatron?u=22427713&redirect_uri=https%3A%2F%2Fwww.cellstream.com%2Fcomponent%2Ftags%2Ftag%2Fwireshark&utm_medium=widget
+Maintaining multiple repositories, keeping versions synchronized
+and ensuring everyone has access to the latest improvements has
+become increasingly challenging.
 
-Thanks for supporting my work.
+I also recognize that many Wireshark users are unfamiliar with
+GitHub and simply want an easy way to find, download and install
+a profile.
+
+For these reasons, I have decided to consolidate the ongoing
+development and distribution of our Wireshark profiles into a
+single repository.
+
+## What Will You Find at the New Repository?
+
+- Wireshark 5.x configuration profiles
+- Specialized Wireshark Analysis Profile Suites
+- Our collection of legacy Wireshark profiles
+- Search and filtering capabilities
+- Individual profile downloads
+- Multiple profile selection and bulk downloads
+- Download All capabilities
+- Packet Analyst's Field Guides
+- Companion packet captures and practical exercises for selected suites
+- Future improvements, additions and updates
+
+The objective continues to be making packet analysis easier,
+faster, more productive and hopefully a little more fun!
+
+## What About Wireshark 5.x?
+
+One of the most exciting developments has been the introduction
+of our Wireshark Analysis Profile Suites.
+
+These suites provide multiple perspectives on the same packet
+capture, allowing the analyst to focus on specific protocols,
+behaviors and troubleshooting objectives simply by switching
+between related profiles.
+
+Some examples include:
+
+- Advanced Better Default Suite
+- Layer 2 Ethernet Analysis Suite
+- TCP Analysis Suite
+- DHCP Analysis Suite
+- VoIP Analysis Suite
+- WLAN Analysis Suite
+- QUIC Analysis Suite
+- Data Center Analysis Suite
+
+And there is considerably more to come!
+
+## What Happens to This GitHub Repository?
+
+> [!NOTE]
+> This GitHub repository will remain available as a historical
+> resource. Existing files and releases will be preserved.
+> The profiles stored here should be considered legacy profiles
+> and will no longer be actively maintained or updated.
+
+If you are currently using these profiles, this change does not
+require you to remove or replace them.
+
+If you are upgrading to Wireshark 5.x, I encourage you to explore
+our new collection of profiles specifically developed for that
+generation of Wireshark.
+
+## Where Do I Go Now?
+
+### [Download Our FREE Wireshark Profiles and Analysis Suites](https://www.cellstream.com/wireshark-profiles-repository/)
+
+Please take a moment to update your bookmarks.
+
+If you have referenced this GitHub repository in your own articles,
+presentations, training materials or videos, I would certainly
+appreciate you updating those references when convenient.
+
+## Can I Still Contribute?
+
+Absolutely!
+
+I have always believed that one of the greatest strengths of the
+Wireshark community is our willingness to share knowledge,
+experiences and techniques.
+
+If you have a suggestion, an improvement, a profile you would like
+to contribute, or discover something that needs correcting,
+I would love to hear from you.
+
+- [Contact Me](mailto:andyw@cellstream.com)
+- [Explore Our Wireshark Articles and Resources](https://www.cellstream.com/tag/wireshark/)
+- [Join Our Discord Community](https://discord.gg/3D6xks7eqD)
+
+## Thank You!
+
+The project continues, and there is considerably more to come.
+
+Thank you for your continued support, encouragement and
+participation in the packet analysis community.
+
+Happy Packet Hunting!
+
+**Andy Walding**  
+CellStream, Inc.  
+*Instruction. Knowledge. Skills.*
+
+[www.cellstream.com](https://www.cellstream.com/)
+
+---
+
+Copyright © 2027 CellStream, Inc.
+
+Existing repository content remains available under the
+[MIT License](LICENSE).
